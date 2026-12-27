@@ -1,0 +1,10 @@
+# Orca workspace configuration for svg153/Improved-Shopping-List.
+# Fork de TitoTB/Improved-Shopping-List; frontend JS con package-lock.json (los tests Python de HA requieren Python 3.14, no disponible en este PC).
+scripts:
+  setup: 'npm ci --no-audit --no-fund'
+  archive: 'echo Workspace archived'
+setupAgentStartupPolicy: wait-for-setup
+defaultTabs:
+  - title: Agent
+  - title: Git status
+    command: git status --short
